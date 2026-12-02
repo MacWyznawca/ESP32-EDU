@@ -7,12 +7,12 @@
  *   - Buzzer pasywny: (+) -> GPIO 33 (ew. przez 220 Ohm), (-) -> GND
  *   - Potencjometr: nadal na GPIO 34
  */
-
-constexpr uint8_t PIN_LED_R  = 25;
-constexpr uint8_t PIN_LED_G  = 26;
-constexpr uint8_t PIN_LED_B  = 27;
-constexpr uint8_t PIN_BUZZER = 33;
-constexpr uint8_t PIN_POT    = 34;
+//Piny LED RGB, gdy najdłuszy jest trzeci od lewej (drugi od prawej):
+constexpr uint8_t PIN_LED_R  = 25; // 4 od lewej
+constexpr uint8_t PIN_LED_G  = 26; // 2 od lewej
+constexpr uint8_t PIN_LED_B  = 27; // 1 od lewej
+constexpr uint8_t PIN_BUZZER = 33; // do Llusa
+constexpr uint8_t PIN_POT    = 34; // Do środkowego w potencjometrze
 
 // Zmien na true, jesli w zestawie trafila sie dioda ze wspolna ANODA (najdluzsza noga do 3V3)
 // W zestawie wspolna KATODA (najdluzsza noga do GND)
